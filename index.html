@@ -16,7 +16,7 @@
         <a href="#" class="first-logo">
            <h2 class="logo-text"> COFFEE</h2> 
         </a>
-        <!-- <h2 class="logo-text"> COFFEE</h2> -->
+        
         <ul class="first-menu">
             <button id="menu-close" class="fas fa-times"></button>
             <li class="first-item">
@@ -35,6 +35,13 @@
                 <a href="#Contact" class="link">Contact</a>
             </li>
         </ul>
+        <button id="favorites-open">
+    <i class="fa-regular fa-heart"></i>
+</button>
+        <button id="cart-btn">
+    <i class="fa-solid fa-cart-shopping"></i>
+    <span id="cart-count">0</span>
+</button>
         <button id="menu-open" class="fas fa-bars"></button>
 
     </div>
@@ -47,8 +54,8 @@
             <h3 class="subheading">The place that will brighten your day</h3>
             <p class="explanation">Welcome to Arzum Coffee House. Here, you can enjoy excellent coffee while also savoring our delicious treats.</p>
             <div class="button">
-              <a href="#"  class="btn" >Order now</a>
-              <a href="#" class="btn">Contact us</a>
+              <a href="#menu"  class="btn" >Order now</a>
+              <a href="#Contact" class="btn">Contact us</a>
             </div>
           </div> 
           <div class="firts-image">
@@ -85,31 +92,97 @@
                 <img src="https://i.tmgrup.com.tr/sfr/2026/06/26/espressolu-iced-latte-tarifi-1782451692033.jpg"
                 class="menu-image">
                 <h3 class="name">Ice Latte</h3>
+                <p class="price">6.00 AZN</p>
+
+<div class="menu-buttons">
+    <button class="add-cart" data-name="Ice Latte" data-price="6">
+    Add to cart
+</button>
+
+    <button class="favorite-btn">
+        <i class="fa-regular fa-heart"></i>
+    </button>
+</div>
             </li>
             <li class="menu-item">
                 <img src="https://cdn.shopify.com/s/files/1/0708/0296/4702/files/certified-italian-cappuccino.jpg?v=1763062780"
                 class="menu-image">
                 <h3 class="name">Cappuccino</h3>
+                <p class="price">5.00 AZN</p>
+
+<div class="menu-buttons">
+    <button class="add-cart" data-name="Cappuccino" data-price="5">
+    Add to cart
+</button>
+
+    <button class="favorite-btn">
+        <i class="fa-regular fa-heart"></i>
+    </button>
+</div>
             </li>
             <li class="menu-item">
                 <img src="https://kyivcityroast.com.ua/wp-content/uploads/2025/01/img_6890-750.webp"
                 class="menu-image">
                 <h3 class="name">Americano </h3>
+                <p class="price">4.00 AZN</p>
+
+<div class="menu-buttons">
+    <button class="add-cart" data-name="Americano" data-price="4">
+    Add to cart
+</button>
+
+    <button class="favorite-btn">
+        <i class="fa-regular fa-heart"></i>
+    </button>
+</div>
             </li>
             <li class="menu-item">
                 <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUmgO-bdxUU-fQVr7xgk8BdpJzM5ql6AS0-vjOYfz68KlZX_0N-3KfKAJ8&s=10"
                 class="menu-image">
                 <h3 class="name">Lemonade</h3>
+                <p class="price">4.50 AZN</p>
+
+<div class="menu-buttons">
+    <button class="add-cart" data-name="Lemonade" data-price="4.50">
+    Add to cart
+</button>
+
+    <button class="favorite-btn">
+        <i class="fa-regular fa-heart"></i>
+    </button>
+</div>
             </li>
             <li class="menu-item">
                 <img src="https://cookienameddesire.com/wp-content/uploads/2019/06/bacon-milkshake-5.jpg"
                 class="menu-image">
                 <h3 class="name">Milkshake</h3>
+                <p class="price">7.00 AZN</p>
+
+<div class="menu-buttons">
+    <button class="add-cart" data-name="Milkshake" data-price="7">
+    Add to cart
+</button>
+
+    <button class="favorite-btn">
+        <i class="fa-regular fa-heart"></i>
+    </button>
+</div>
             </li>
             <li class="menu-item">
                 <img src="https://macafeine.ca/cdn/shop/articles/img-1750964117841_1200x.jpg?v=1784040252"
                 class="menu-image">
                 <h3 class="name">Matcha</h3>
+                <p class="price">6.50 AZN</p>
+
+<div class="menu-buttons">
+    <button class="add-cart" data-name="Matcha" data-price="6.50">
+    Add to cart
+</button>
+
+    <button class="favorite-btn">
+        <i class="fa-regular fa-heart"></i>
+    </button>
+</div>
             </li>
         </ul>
     </div>
@@ -176,13 +249,49 @@
     </div>
 </section>
 
-<!-- <footer class="footer-sectoin">
-    <div class="section-content">
-        <p class="copyright-text">©2026 Coffee Shop</p>
-    </div>
-</footer> -->
-</main>
+<footer class="footer-section">
 
+    <div class="footer-content">
+
+        <h2>☕ Arzum Coffee House</h2>
+
+        <ul class="footer-menu">
+            <li><a href="#">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#Gallery">Gallery</a></li>
+            <li><a href="#Contact">Contact</a></li>
+        </ul>
+
+    </div>
+
+    <p class="copyright">
+        © 2026 Arzum Coffee House. All rights reserved.
+    </p>
+
+</footer>
+</main>
+<div class="cart-box" id="cart-box">
+
+    <button id="cart-close">X</button>
+
+    <h2>Your Cart</h2>
+
+    <div id="cart-items"></div>
+
+    <h3>Total: <span id="total">0.00</span> AZN</h3>
+
+</div>
+
+<div class="favorites-box" id="favorites-box">
+
+    <button id="favorites-close">X</button>
+
+    <h2>Your Favorites</h2>
+
+    <div id="favorites-items"></div>
+
+</div>
    <script src="./app.js" ></script>
 </body>
 </html>
