@@ -31,6 +31,9 @@
         <li class="first-item">
                 <a href="#Gallery" class="link">Gallery</a>
             </li>
+           <li class="first-item">
+    <a href="#reservation" class="link">Reservation</a>
+</li>
         <li class="first-item">
                 <a href="#Contact" class="link">Contact</a>
             </li>
@@ -87,12 +90,39 @@
 <section class="menu-section" id="menu">
     <h2 class="section-title">Our menu</h2>
     <div class="section-content">
+        <div class="search-box">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <input type="text" id="search-input"
+           placeholder="Search products...">
+</div>
+<div class="filter-buttons">
+    <button class="filter-btn active" data-category="all">All</button>
+    <button class="filter-btn" data-category="hot">Hot Coffee</button>
+    <button class="filter-btn" data-category="cold">Cold Drinks</button>
+    <button class="filter-btn" data-category="milkshake">Milkshakes</button>
+    <button class="filter-btn" data-category="tea">Tea</button>
+</div>
+<div class="sort-box">
+    <label for="sort-price">Sort by:</label>
+
+    <select id="sort-price">
+        <option value="default">Default</option>
+        <option value="low">Price: Low to High</option>
+        <option value="high">Price: High to Low</option>
+    </select>
+</div>
+<p id="no-result">No products found.</p>
         <ul class="menu-list">
-            <li class="menu-item">
+            <li class="menu-item" data-category="cold">
                 <img src="https://i.tmgrup.com.tr/sfr/2026/06/26/espressolu-iced-latte-tarifi-1782451692033.jpg"
                 class="menu-image">
                 <h3 class="name">Ice Latte</h3>
                 <p class="price">6.00 AZN</p>
+                <button class="ingredients-btn">Ingredients</button>
+
+<p class="ingredients">
+    Espresso, milk, ice.
+</p>
 
 <div class="menu-buttons">
     <button class="add-cart" data-name="Ice Latte" data-price="6">
@@ -104,11 +134,16 @@
     </button>
 </div>
             </li>
-            <li class="menu-item">
+            <li class="menu-item" data-category="hot">
                 <img src="https://cdn.shopify.com/s/files/1/0708/0296/4702/files/certified-italian-cappuccino.jpg?v=1763062780"
                 class="menu-image">
                 <h3 class="name">Cappuccino</h3>
                 <p class="price">5.00 AZN</p>
+                <button class="ingredients-btn">Ingredients</button>
+
+<p class="ingredients">
+    Espresso, steamed milk, milk foam.
+</p>
 
 <div class="menu-buttons">
     <button class="add-cart" data-name="Cappuccino" data-price="5">
@@ -120,11 +155,16 @@
     </button>
 </div>
             </li>
-            <li class="menu-item">
+            <li class="menu-item" data-category="hot">
                 <img src="https://kyivcityroast.com.ua/wp-content/uploads/2025/01/img_6890-750.webp"
                 class="menu-image">
                 <h3 class="name">Americano </h3>
                 <p class="price">4.00 AZN</p>
+                <button class="ingredients-btn">Ingredients</button>
+
+<p class="ingredients">
+    Espresso, hot water.
+</p>
 
 <div class="menu-buttons">
     <button class="add-cart" data-name="Americano" data-price="4">
@@ -136,11 +176,18 @@
     </button>
 </div>
             </li>
-            <li class="menu-item">
+            <li class="menu-item" data-category="cold">
                 <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUmgO-bdxUU-fQVr7xgk8BdpJzM5ql6AS0-vjOYfz68KlZX_0N-3KfKAJ8&s=10"
                 class="menu-image">
                 <h3 class="name">Lemonade</h3>
                 <p class="price">4.50 AZN</p>
+                <button class="ingredients-btn">Ingredients</button>
+
+            <p class="ingredients">
+                  Lemon,water,sugar,mint,ice.
+            </p>
+                
+                
 
 <div class="menu-buttons">
     <button class="add-cart" data-name="Lemonade" data-price="4.50">
@@ -152,12 +199,16 @@
     </button>
 </div>
             </li>
-            <li class="menu-item">
+            <li class="menu-item" data-category="milkshake">
                 <img src="https://cookienameddesire.com/wp-content/uploads/2019/06/bacon-milkshake-5.jpg"
                 class="menu-image">
                 <h3 class="name">Milkshake</h3>
                 <p class="price">7.00 AZN</p>
+                <button class="ingredients-btn">Ingredients</button>
 
+            <p class="ingredients">
+    Milk,vanilla ice cream.
+</p>
 <div class="menu-buttons">
     <button class="add-cart" data-name="Milkshake" data-price="7">
     Add to cart
@@ -168,12 +219,16 @@
     </button>
 </div>
             </li>
-            <li class="menu-item">
+            <li class="menu-item" data-category="tea">
                 <img src="https://macafeine.ca/cdn/shop/articles/img-1750964117841_1200x.jpg?v=1784040252"
                 class="menu-image">
                 <h3 class="name">Matcha</h3>
                 <p class="price">6.50 AZN</p>
+                <button class="ingredients-btn">Ingredients</button>
 
+                <p class="ingredients">
+    Matcha powder,milk.
+</p>
 <div class="menu-buttons">
     <button class="add-cart" data-name="Matcha" data-price="6.50">
     Add to cart
@@ -213,6 +268,71 @@
         </ul>
     </div>
 </section>
+<div class="booking-layout">
+<section class="hours-section">
+
+    <h2 class="section-title">Opening Hours</h2>
+
+    <div class="hours-box">
+
+        <i class="fa-regular fa-clock"></i>
+
+        <h3>Monday - Sunday</h3>
+
+        <p>08:00 - 21:00</p>
+
+        <div id="opening-status"></div>
+
+        <p id="opening-message"></p>
+
+    </div>
+
+</section>
+<section class="reservation-section" id="reservation">
+
+    <h2 class="section-title">Book a Table</h2>
+
+    <p class="reservation-text">
+        Reserve your table and enjoy your coffee.
+    </p>
+
+    <form id="reservation-form">
+
+        <label for="reservation-name">Full name</label>
+        <input type="text" id="reservation-name"
+               placeholder="Your name" required>
+
+        <label for="reservation-phone">Phone number</label>
+        <input type="tel" id="reservation-phone"
+               placeholder="Your phone number" required>
+
+        <label for="reservation-date">Date</label>
+        <input type="date" id="reservation-date" required>
+
+        <label for="reservation-time">Time</label>
+        <input type="time" id="reservation-time"
+              min="08:00" max="20:00" required>
+
+        <label for="reservation-guests">Number of guests</label>
+        <select id="reservation-guests" required>
+            <option value="1">1 person</option>
+            <option value="2">2 people</option>
+            <option value="3">3 people</option>
+            <option value="4">4 people</option>
+            <option value="5">5 people</option>
+            <option value="6">6 people</option>
+            <option value="7">7 people</option>
+            <option value="8">8 people</option>
+        </select>
+
+        <button type="submit">Reserve a Table</button>
+
+        <p id="reservation-message" role="status"></p>
+
+    </form>
+
+</section>
+</div>
 
 <section class="contact-section" id="Contact">
     <h2 class="section-title">Contact Us</h2>
@@ -232,12 +352,9 @@
             </li>
             <li class="contact-info">
                 <i class=" fa-regular fa-clock"></i>
-                <p>Monday-Saturday: 9:00Am - 7:00PM</p>
+                <p>Monday-Sunday: 08:00 - 21:00</p>
             </li>
-            <li class="contact-info">
-                <i class="fa-regular fa-clock"></i>
-                <p>Sunday:Closed</p>
-            </li>
+            
         </ul>
 
         <form action="#" class="contact-form">
@@ -256,12 +373,13 @@
         <h2>☕ Arzum Coffee House</h2>
 
         <ul class="footer-menu">
-            <li><a href="#">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#menu">Menu</a></li>
-            <li><a href="#Gallery">Gallery</a></li>
-            <li><a href="#Contact">Contact</a></li>
-        </ul>
+    <li><a href="#">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#menu">Menu</a></li>
+    <li><a href="#Gallery">Gallery</a></li>
+    <li><a href="#reservation">Reservation</a></li>
+    <li><a href="#Contact">Contact</a></li>
+</ul>
 
     </div>
 
@@ -278,8 +396,28 @@
     <h2>Your Cart</h2>
 
     <div id="cart-items"></div>
+    <div class="coupon-box">
+
+    <input type="text" id="coupon-input"
+           placeholder="Enter coupon code">
+
+    <button id="apply-coupon">Apply</button>
+
+</div>
+
+<p id="coupon-message"></p>
+
+<p>Subtotal: <span id="subtotal">0.00</span> AZN</p>
+
+<p>Discount: <span id="discount">0.00</span> AZN</p>
+
 
     <h3>Total: <span id="total">0.00</span> AZN</h3>
+    <button id="clear-cart">
+    <i class="fa-solid fa-trash"></i>
+    Clear Cart
+</button>
+<button id="checkout-btn">Checkout</button>
 
 </div>
 
@@ -292,6 +430,51 @@
     <div id="favorites-items"></div>
 
 </div>
+<div id="lightbox">
+    <button id="lightbox-close">&times;</button>
+
+    <button id="prev-image">&#10094;</button>
+
+    <img id="lightbox-image" src="" alt="Gallery image">
+
+    <button id="next-image">&#10095;</button>
+</div>
+
+<div id="checkout-box">
+
+    <button id="checkout-close">X</button>
+
+    <h2>Checkout</h2>
+
+    <form id="checkout-form">
+
+        <label>Full name</label>
+        <input type="text" id="customer-name"
+               placeholder="Your name" required>
+
+        <label>Phone number</label>
+        <input type="tel"
+               placeholder="Your phone number" required>
+
+        <label>Delivery address</label>
+        <textarea placeholder="Your address" required></textarea>
+
+        <label>Payment method</label>
+
+        <select required>
+            <option value="cash">Cash on delivery</option>
+            <option value="card">Card on delivery</option>
+        </select>
+
+        <h3>Total: <span id="checkout-total">0.00</span> AZN</h3>
+
+        <button type="submit" id="place-order">
+            Place Order
+        </button>
+
+    </form>
+</div>
+<div id="notification" role="status"></div>
    <script src="./app.js" ></script>
 </body>
 </html>
